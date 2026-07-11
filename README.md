@@ -26,7 +26,7 @@ This project is a Python-based Password Strength Checker that evaluates the stre
 3. Run:
 
 ```bash
-python password_strength_checker.py
+password_strength_checker.py
 ```
 
 ## Future Scope
